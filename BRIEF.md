@@ -1,3 +1,11 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./licenses/brief-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./licenses/brief-logo.svg">
+    <img alt="BRIEF — Baseline Rights, Intent, and Explanation File" src="./licenses/brief-logo.svg" width="320">
+  </picture>
+</p>
+
 > **SOURCE CODE DISCLOSURE NOTICE:**
 > - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
@@ -5,6 +13,7 @@
 # BRIEF — Baseline Rights, Intent, & Explanation File
 **Spec Version:** BRIEF-1.0  
 **Project:** COPOL (COmmon Business Oriented Prompting)  
+**Copyright:** Copyright (c) 2026 Nostalgintosh  
 **Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
 **SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
 **Governing Legal Text:** See `/licenses/` directory
@@ -97,3 +106,5 @@ Reviewed by / date:     ____________________________
 
 * **Earlier releases:** Versions published before this file was added were released under Apache-2.0 alone. Copies of those versions remain available under the terms they were released with.
 * **Third-party code:** None. The `copol-vscode` extension has no runtime or development dependencies.
+* **Example references:** Third-party product names appearing in example `.cpl` prompts (such as HotSchedules, Firebase, and Google Vision) are illustrative examples only and belong to their respective trademark owners.
+
