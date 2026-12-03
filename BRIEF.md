@@ -11,12 +11,13 @@
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 # BRIEF — Baseline Rights, Intent, & Explanation File
-**Spec Version:** BRIEF-1.0  
 **Project:** COPOL (COmmon Business Oriented Prompting)  
+**Document Revision:** [`6fbb0d9b5815`](https://github.com/Nostalgintosh/COPOL-DOCUMENT/tree/6fbb0d9b5815b6f6ebc6067e6e404046e90d51b5)  
+**Version (COPOL Language VS Code extension):** [`0.1.0`](https://github.com/Nostalgintosh/COPOL-DOCUMENT/blob/6fbb0d9b5815b6f6ebc6067e6e404046e90d51b5/copol-vscode/package.json#L5)  
 **Copyright:** Copyright (c) 2026 Nostalgintosh  
 **Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
 **SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
-**Governing Legal Text:** See `/licenses/` directory
+**Governing Legal Text:** [Repository notice](https://github.com/Nostalgintosh/COPOL-DOCUMENT/blob/6fbb0d9b5815b6f6ebc6067e6e404046e90d51b5/LICENSE) | [MIT](https://github.com/Nostalgintosh/COPOL-DOCUMENT/blob/6fbb0d9b5815b6f6ebc6067e6e404046e90d51b5/licenses/MIT.txt) | [Apache-2.0](https://github.com/Nostalgintosh/COPOL-DOCUMENT/blob/6fbb0d9b5815b6f6ebc6067e6e404046e90d51b5/licenses/APACHE-2.0.txt) | [GPL-3.0-only](https://github.com/Nostalgintosh/COPOL-DOCUMENT/blob/6fbb0d9b5815b6f6ebc6067e6e404046e90d51b5/licenses/GPL-3.0.txt)
 
 ---
 
