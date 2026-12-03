@@ -1,4 +1,7 @@
 # COPOL-DOCUMENT
+
+[![BRIEF: Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed%20%7C%20Choose%20Track-007EC6?style=flat-square)](./BRIEF.md)
+
 ### COmmon Prompting Oriented Language
 
 This is design for optimizing prompt writing to make it more clear and professional.
@@ -211,6 +214,10 @@ and the assign to what you will need in order to assign to each agents or subage
 ```
 
 ## License
+
+> **SOURCE CODE DISCLOSURE NOTICE:**
+> - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
+> - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 This project is multi-licensed under **[MIT / Apache-2.0 / GPL-3.0]** (choose the track that fits your use case).
 
